@@ -8,7 +8,11 @@ from pyspark.sql.types import *
 
 # COMMAND ----------
 
-# DBTITLE 1,create catalog shcema and volume
+
+
+# COMMAND ----------
+
+# DBTITLE 0,create catalog shcema and volume
 spark.sql("CREATE CATALOG IF NOT EXISTS workspace")
 spark.sql("CREATE SCHEMA IF NOT EXISTS workspace.default")
 spark.sql("CREATE VOLUME IF NOT EXISTS workspace.default.cricket_api_project")
