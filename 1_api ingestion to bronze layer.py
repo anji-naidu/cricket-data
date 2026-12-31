@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # DBTITLE 1,import library
 import requests
 import json
@@ -22,7 +26,7 @@ base_path = '/Volumes/workspace/default/cricket_api_project'
 
 # COMMAND ----------
 
-# DBTITLE 1,calling cricket api
+# DBTITLE 1,calling cricket api data
 API_KEY =' d053b807-41d6-4d2a-a8f1-b037226c2e1e'
 api_url = f"https://api.cricapi.com/v1/countries?apikey=d053b807-41d6-4d2a-a8f1-b037226c2e1e&offset=0"
 response = requests.get(api_url)
